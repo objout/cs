@@ -2,6 +2,7 @@
 
 if [ -z "$1" ] ; then
   echo "Usage: $0 <path to aac file>"
+  exit 1
 fi
 
 FFMPEG_CMD="ffmpeg"
