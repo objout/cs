@@ -7,7 +7,7 @@ fi
 
 FFMPEG_CMD="ffmpeg"
 INPUT_FILE="$1"
-OUTPUT_FILE="$(basename $INPUT_FILE .aac).mp3"
+OUTPUT_FILE="$(basename "$INPUT_FILE" .aac).mp3"
 
 $FFMPEG_CMD \
   -i "$INPUT_FILE" \
